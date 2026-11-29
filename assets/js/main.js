@@ -1087,6 +1087,27 @@ if (year) year.textContent = new Date().getFullYear();
 
 const NEWS_ITEMS = [
   {
+    id: 'worlds-of-hardware-festival-2026',
+    eyebrow: 'Outreach',
+    title: '25/11/2026 - AMSG Students at the Worlds of Hardware Festival',
+    summary: 'AMSG students presented their research at the Worlds of Hardware Festival, held at the Faculty of Electrical and Computer Engineering.',
+    details: [
+      'AMSG students presented their research at the Worlds of Hardware Festival, held at the Faculty of Electrical and Computer Engineering, Technion.',
+      'The festival is an event for students that showcases the world of hardware and the professional opportunities available in the field. It brings together meetings with industry companies, lectures, and activities offering exposure to research, technologies, and career paths in the hardware sector.',
+      'Thanks to everyone who stopped by our posters and asked good questions.'
+    ],
+    images: [
+      'assets/img/events/worlds_of_hardware_2026/woh_0.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_1.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_2.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_3.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_4.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_5.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_6.jpeg',
+      'assets/img/events/worlds_of_hardware_2026/woh_7.jpeg'
+    ]
+  },
+  {
     id: 'group-event-hula-valley-2026',
     eyebrow: 'Group Event',
     title: '15/11/2026 - AMSG Group Event in the Hula Valley',
@@ -1327,9 +1348,9 @@ const NEWS_ITEMS = [
 
 const NEWS_ITEMS_MAP = Object.fromEntries(NEWS_ITEMS.map((item) => [item.id, item]));
 const INDEX_NEWS_PREVIEW_IDS = [
+  'worlds-of-hardware-festival-2026',
   'group-event-hula-valley-2026',
-  'jeries-che-scholarship',
-  'nvmts-2026-tokyo-poster'
+  'jeries-che-scholarship'
 ];
 const INDEX_NEWS_PREVIEW_ITEMS = INDEX_NEWS_PREVIEW_IDS
   .map((id) => NEWS_ITEMS_MAP[id])
